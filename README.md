@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./ruksana.png" width="130" style="border-radius: 50%;" alt="Ruksana's Photo" />
+<img src="./ruksana.png" width="300" alt="React Next.js TypeScript Banner" />
 
 # Hi there, I'm Ruksana 👋
 
@@ -88,6 +88,18 @@ const ruksana = {
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ruksana&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+
+[![Ruksana's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ruksana&theme=react-dark&hide_border=true&area=true)](https://github.com/ruksana)
+
+</div>
+
+> 🌱 *Just getting started — watch this graph fill up!*
 
 ---
 
