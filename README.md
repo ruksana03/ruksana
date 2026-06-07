@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/ruksana" width="130" style="border-radius: 50%;" alt="Ruksana's Photo" />
+<img src="./ruksana.png" width="130" style="border-radius: 50%;" alt="Ruksana's Photo" />
 
 # Hi there, I'm Ruksana 👋
 
